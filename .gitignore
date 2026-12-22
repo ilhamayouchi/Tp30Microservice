@@ -1,0 +1,15 @@
+# Secrets et fichiers locaux
+.env
+.env.*
+*.log
+*.pem
+*.key
+ngrok.yml
+ngrok.yaml
+.idea/
+.vscode/
+**/target/
+# Maven Wrapper télécharge ce fichier au besoin
+**/.mvn/wrapper/maven-wrapper.jar
+# Inclure volontairement les journaux de validation livrés (sans secrets)
+!docs/preuves/*.log

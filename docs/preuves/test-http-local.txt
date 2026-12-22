@@ -1,0 +1,16 @@
+Test réel du JAR Spring Boot, hors Docker (Linux, 21 décembre 2026 UTC).
+Commande de démarrage : java -jar target/Point-of-sale-0.0.1-SNAPSHOT.jar --server.address=127.0.0.1
+
+GET /
+Hello from spring boot application :)
+HTTP 200
+
+GET /user
+Users
+HTTP 200
+
+GET /presentation
+presentation
+HTTP 200
+
+SUCCÈS : les trois réponses et les statuts HTTP sont conformes.

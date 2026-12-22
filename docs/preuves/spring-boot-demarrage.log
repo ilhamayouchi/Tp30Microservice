@@ -1,0 +1,21 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.1)
+
+2026-12-21T17:56:41.368Z  INFO 8 --- [           main] c.e.P.of.sale.PointOfSaleApplication     : Starting PointOfSaleApplication using Java 21.0.13.1 with PID 8 (/workspace/scratch/10d7c02f5219/TP-Jenkins-CICD/POV-JAVA/target/Point-of-sale-0.0.1-SNAPSHOT.jar started by agent in /workspace/scratch/10d7c02f5219/TP-Jenkins-CICD/POV-JAVA)
+2026-12-21T17:56:41.374Z  INFO 8 --- [           main] c.e.P.of.sale.PointOfSaleApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-21T17:56:42.438Z  INFO 8 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8282 (http)
+2026-12-21T17:56:42.454Z  INFO 8 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-21T17:56:42.454Z  INFO 8 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.17]
+2026-12-21T17:56:42.482Z  INFO 8 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-21T17:56:42.483Z  INFO 8 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1033 ms
+2026-12-21T17:56:42.762Z  INFO 8 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8282 (http) with context path ''
+2026-12-21T17:56:42.781Z  INFO 8 --- [           main] c.e.P.of.sale.PointOfSaleApplication     : Started PointOfSaleApplication in 1.98 seconds (process running for 2.532)
+2026-12-21T17:56:43.346Z  INFO 8 --- [0.1-8282-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-21T17:56:43.346Z  INFO 8 --- [0.1-8282-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-21T17:56:43.347Z  INFO 8 --- [0.1-8282-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
